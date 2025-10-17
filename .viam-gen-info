@@ -1,0 +1,13 @@
+{
+  "module_name": "control-groups",
+  "namespace": "michaellee1019",
+  "language": "python",
+  "resource_type": "component",
+  "resource_subtype": "servo",
+  "model_name": "servo",
+  "enable_cloud_build": true,
+  "initialize_git": false,
+  "generator_version": "0.1.0",
+  "generated_on": "2025-10-13T22:13:02.343622Z",
+  "module_readme_link": "README.md"
+}
